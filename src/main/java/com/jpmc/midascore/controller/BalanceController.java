@@ -20,7 +20,7 @@ public class BalanceController {
     public Balance getBalance(@RequestParam Long userId) {
         float balance = 0;
 
-        // FIX: Added .orElse(null) to unwrap the Optional
+        
         UserRecord user = userRepository.findById(userId).orElse(null);
 
         if (user != null) {
